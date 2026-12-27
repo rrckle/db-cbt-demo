@@ -1,0 +1,30 @@
+/* タイトルバーと枠だけで移動・拡縮。内容のスクロールや文字選択は妨げない。 */
+.floating{max-width:100vw;max-height:100dvh;isolation:isolate}
+.floating[hidden]{display:none!important}
+.floating-grip{cursor:move;touch-action:none;user-select:none}
+.resize-handle{position:absolute;touch-action:none;display:block;z-index:20}
+.resize-n,.resize-s{left:11px;right:11px;height:6px}
+.resize-w,.resize-e{top:11px;bottom:11px;width:6px}
+.resize-ne,.resize-nw,.resize-se,.resize-sw{height:13px;width:13px}
+.resize-n,.resize-ne,.resize-nw{top:0}
+.resize-s,.resize-se,.resize-sw{bottom:0}
+.resize-e,.resize-ne,.resize-se{right:0}
+.resize-w,.resize-nw,.resize-sw{left:0}
+.resize-se::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(-45deg,transparent 0 2px,#7390a9 2px 3px);clip-path:polygon(100% 10%,100% 100%,10% 100%)}
+#toast{z-index:10000}
+
+#calculator{position:fixed;left:calc(100vw - 365px);top:17vh;border-radius:10px;border:1px solid #aabcce;width:18em;background:white;box-shadow:0 8px 36px #122e5440;font-size:16px;overflow:auto}
+#calculator[data-size="0"]{font-size:13px}
+#calculator[data-size="2"]{font-size:20px}
+.calc-head{padding:.55em .65em;background:#edf4fc;border-bottom:1px solid var(--line)}
+.calc-head .row{gap:.18em}
+.calc-head .mini{font-size:.85em;padding:.28em .5em}
+.calc-display{margin:.6em .6em 0;padding:.35em .55em;border-radius:6px;text-align:right;border:1px solid var(--line);background:#f4f8fa;line-height:1.2;font-family:Consolas,monospace}
+.calc-display small{display:block;min-height:1.2em}
+.calc-display output{font-size:1.64em;overflow-wrap:anywhere;display:block}
+.calc-display .compact{font-size:1.05em;line-height:1.86}
+.calc-keys{display:grid;grid-template-columns:repeat(4,1fr);gap:.32em;padding:.6em}
+.calc-keys button{padding:.49em .18em;font-size:1.05em}
+body.inverse #root,body.inverse dialog,body.inverse #toast{filter:invert(1) hue-rotate(180deg)}
+body.inverse .floating{box-shadow:0 8px 34px #11213366}
+button[data-do="contrast"][aria-pressed="true"]{background:#1c3651;color:white}

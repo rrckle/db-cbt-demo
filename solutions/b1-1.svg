@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" viewBox="0 0 900 760" width="900" height="760">
+  <title>星めぐり　B-1 問1　上映会の予約　解答例と考え方</title>
+  <style>
+    text { font:22px sans-serif; fill:#162c47 }
+    .title { font-size:34px; font-weight:bold }
+    .label { font-size:20px; font-weight:bold; fill:#087268 }
+    .minor { font-size:19px; fill:#485f79 }
+    .bold { font-weight:bold }
+    .sql { font:21px monospace; fill:#1a4366; white-space:pre }
+    .panel { fill:#f2f7fb; stroke:#d7e3ef }
+    .rule { stroke:#c8d8e8; fill:none }
+  </style>
+  <rect width="900" height="760" fill="#fff"/>
+  <path d="M0 0h900v8H0z" fill="#087268"/>
+  <text x="42" y="54" class="label">科目 B-1　/　問1　　解答例と考え方</text>
+  <text x="858" y="54" class="minor" text-anchor="end">関係と一意制約</text>
+  <text x="42" y="106" class="title">上映会の予約</text>
+  <text x="42" y="163" class="label">設問1　予約の関係</text>
+  <rect x="42" y="194" width="816" height="123" rx="12" class="panel"/>
+  <g fill="#fff" stroke="#087268" stroke-width="2">
+    <rect x="80" y="225" width="172" height="60" rx="6"/>
+    <rect x="364" y="225" width="172" height="60" rx="6"/>
+    <rect x="648" y="225" width="172" height="60" rx="6"/>
+    <path d="M252 255H364m-17-10 17 10-17 10M648 255H536m17-10-17 10 17 10" fill="none" stroke-width="3"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="166" y="263">会員</text><text x="450" y="263">予約</text><text x="734" y="263">上映回</text>
+  </g>
+  <text x="42" y="369">1件の予約には会員が1人、上映回が一つ対応する。会員も上映回も、</text>
+  <text x="42" y="405">それぞれ複数の予約に対応するので、矢印の先はどちらも予約になる。</text>
+  <text x="42" y="441">会場は上映回から分かるので、予約に直接結ぶ必要はない。</text>
+  <text x="42" y="501" class="label">設問2　二重予約の防止</text>
+  <rect x="42" y="527" width="816" height="102" rx="12" class="panel"/>
+  <text x="66" y="569" class="bold">会員番号と回番号の組を一意にする。予約番号が異なっても、</text>
+  <text x="66" y="604" class="bold">同じ会員が同じ上映回を二度予約できないようにするため。</text>
+  <text x="42" y="674">人数を組に含めると、人数を変えて再び予約できてしまう。</text>
+  <path class="rule" d="M42 700H858"/>
+  <text x="42" y="736" class="minor">星めぐり　/　自作サンプル</text>
+  <text x="858" y="736" class="minor" text-anchor="end">B-1　問1</text>
+</svg>

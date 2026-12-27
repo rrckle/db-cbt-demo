@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" viewBox="0 0 900 760" width="900" height="760">
+  <title>星めぐり　B-1 問2　機材の点検　問題</title>
+  <style>
+    text { font:22px sans-serif; fill:#162c47 }
+    .title { font-size:34px; font-weight:bold }
+    .label { font-size:20px; font-weight:bold; fill:#1959ac }
+    .minor { font-size:19px; fill:#485f79 }
+    .bold { font-weight:bold }
+    .sql { font:21px monospace; fill:#1a4366; white-space:pre }
+    .panel { fill:#f2f7fb; stroke:#d7e3ef }
+    .rule { stroke:#c8d8e8; fill:none }
+  </style>
+  <rect width="900" height="760" fill="#fff"/>
+  <path d="M0 0h900v8H0z" fill="#1959ac"/>
+  <text x="42" y="54" class="label">科目 B-1　/　問2　　問題</text>
+  <text x="858" y="54" class="minor" text-anchor="end">属性とキー</text>
+  <text x="42" y="106" class="title">機材の点検</text>
+  <text x="42" y="161">移動のたびに投影機やスクリーンを点検する。同じ機材を同じ日に</text>
+  <text x="42" y="196">何度も点検することがあり、点検ごとに固有の点検IDを発行する。</text>
+  <rect x="42" y="228" width="816" height="219" rx="12" class="panel"/>
+  <text x="66" y="270" class="bold">表1　機材表</text>
+  <text x="462" y="270" class="bold">表2　点検票の例</text>
+  <path class="rule" d="M430 254V423M66 332H397M462 332H832M66 379H397M462 379H832"/>
+  <text x="66" y="319" class="label">機材ID</text><text x="225" y="319" class="label">機材名</text>
+  <text x="66" y="365">M12</text><text x="225" y="365">投影機</text>
+  <text x="66" y="411">M15</text><text x="225" y="411">スクリーン</text>
+  <text x="462" y="319">点検ID</text><text x="617" y="319">P103</text>
+  <text x="462" y="365">対象</text><text x="617" y="365">M12　投影機</text>
+  <text x="462" y="411">点検日・判定</text><text x="617" y="411">6月5日　合格</text>
+  <text x="42" y="500" class="label">設問1　点検表の設計</text>
+  <text x="42" y="536">点検票1枚を1行として、点検ID、対象の機材、点検日、判定を保存する。</text>
+  <text x="42" y="571">機材表の主キーは機材IDである。機材名を重複して持たずに済むよう、</text>
+  <text x="42" y="606">点検表の列を全て挙げ、主キーと外部キーを指定せよ。</text>
+  <text x="42" y="645" class="label">設問2　機材名の変更</text>
+  <text x="42" y="680">機材名が変わる場合を考え、重複を避ける理由を60字以内で述べよ。</text>
+  <path class="rule" d="M42 700H858"/>
+  <text x="42" y="736" class="minor">星めぐり　/　自作サンプル</text>
+  <text x="858" y="736" class="minor" text-anchor="end">p. 2</text>
+</svg>

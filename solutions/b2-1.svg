@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" viewBox="0 0 900 760" width="900" height="760">
+  <title>星めぐり　B-2 問1　台本の改訂履歴　解答例と考え方</title>
+  <style>
+    text { font:22px sans-serif; fill:#162c47 }
+    .title { font-size:34px; font-weight:bold }
+    .label { font-size:20px; font-weight:bold; fill:#087268 }
+    .minor { font-size:19px; fill:#485f79 }
+    .bold { font-weight:bold }
+    .sql { font:21px monospace; fill:#1a4366; white-space:pre }
+    .panel { fill:#f2f7fb; stroke:#d7e3ef }
+    .rule { stroke:#c8d8e8; fill:none }
+  </style>
+  <rect width="900" height="760" fill="#fff"/>
+  <path d="M0 0h900v8H0z" fill="#087268"/>
+  <text x="42" y="54" class="label">科目 B-2　/　問1　　解答例と考え方</text>
+  <text x="858" y="54" class="minor" text-anchor="end">履歴を残す設計</text>
+  <text x="42" y="106" class="title">台本の改訂履歴</text>
+  <text x="42" y="159" class="label">設問1　改訂版と他の表の関係</text>
+  <text x="42" y="203" class="bold">台本 → 改訂版　　　改訂版 → 投影記録</text>
+  <text x="42" y="242">一つの台本に複数の版があり、一つの版を複数回の投影に使える。</text>
+  <text x="42" y="300" class="label">設問2　改訂版の列</text>
+  <rect x="42" y="324" width="816" height="123" rx="12" class="panel"/>
+  <text x="66" y="370" class="bold">版ID</text><text x="240" y="370" class="bold">台本ID</text>
+  <text x="438" y="370" class="bold">版番号</text><text x="646" y="370" class="bold">本文</text>
+  <text x="66" y="416">主キー</text><text x="240" y="416">外部キー</text>
+  <text x="438" y="416">空欄</text><text x="646" y="416">空欄</text>
+  <text x="42" y="489">版番号は台本ごとに1から始まるので、単独では版を特定できない。</text>
+  <text x="42" y="525">全体で一意な版IDを主キーにし、台本IDで元の台本を参照する。</text>
+  <text x="42" y="584" class="label">設問3　投影記録の外部キー</text>
+  <text x="42" y="628" class="bold">投影記録に版IDを残す。台本が改訂された後でも、投影時に使った</text>
+  <text x="42" y="663" class="bold">版の本文を特定できるから。</text>
+  <path class="rule" d="M42 700H858"/>
+  <text x="42" y="736" class="minor">星めぐり　/　自作サンプル</text>
+  <text x="858" y="736" class="minor" text-anchor="end">B-2　問1</text>
+</svg>

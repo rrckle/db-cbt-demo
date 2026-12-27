@@ -1,0 +1,60 @@
+/* 文字サイズ、折り返し、余白を入力欄とマークの層で揃える。 */
+.text-editor {min-width:0;--edit-padding:9px 11px}
+.edit-area {position:relative;isolation:isolate;background:white;border-radius:7px}
+.text-editor textarea,.edit-layer {
+  margin:0;padding:var(--edit-padding);font:inherit;line-height:1.6;
+  tab-size:4;white-space:pre-wrap;overflow-wrap:break-word;word-break:normal;
+}
+.text-editor textarea {
+  position:relative;background:transparent;min-height:84px;max-width:100%;resize:both;
+}
+.edit-layer {
+  position:absolute;left:1px;top:1px;overflow:hidden;pointer-events:none;
+  color:transparent;user-select:none;
+}
+.edit-layer mark {color:transparent}
+.text-editor [data-tone=red] {background:#ffb3b5}
+.text-editor [data-tone=blue] {background:#98d1ff}
+.text-editor [data-tone=yellow] {background:#ffed66}
+.text-editor [data-tone=white] {background:white}
+.edit-layer .current-hit {outline:2px solid #bd6100;background:#ffd643}
+.edit-count {display:block;margin:3px 0 5px;text-align:right;font-variant-numeric:tabular-nums}
+.edit-tools,.edit-buttons,.edit-find,.memo-tools,.memo-footer {
+  display:flex;flex-wrap:wrap;align-items:center;gap:5px;
+}
+.edit-tools,.memo-tools,.memo-footer {justify-content:space-between}
+.text-editor button,.edit-query {padding:4px 8px;font-size:13px;line-height:1.5;min-height:30px}
+.edit-find {flex-wrap:nowrap;min-width:0;flex:1 1 200px;justify-content:flex-end}
+.edit-find button {min-width:31px}
+.edit-query {flex:1;max-width:190px}
+.edit-hits {white-space:nowrap}
+.edit-hits:empty {display:none}
+.kind-sql .edit-area {font-family:Consolas,monospace}
+
+/* メモは左側に開き、右側の解答欄への転記を妨げない。 */
+#memoPanel {
+  position:fixed;left:min(36px,3vw);top:min(110px,12vh);right:auto;
+  width:min(495px,94vw);height:min(460px,83dvh);
+  min-width:min(330px,94vw);min-height:min(340px,83dvh);padding:0;
+}
+#memoPanel:not([hidden]) {display:flex;flex-direction:column}
+#memoPanel[hidden] {display:none}
+#memoPanel.translucent {opacity:.68}
+#memoPanel [aria-pressed=true] {background:var(--pale);color:#114b94;border-color:#79abe3}
+.memo-title {
+  padding:7px 10px 7px 15px;background:#f1f6fc;border-bottom:1px solid var(--line);
+  border-radius:10px 10px 0 0;cursor:move;user-select:none;
+}
+.memo-title strong {flex:1}
+.memo-title button.flat {padding:4px}
+.memo-body {
+  display:flex;flex-direction:column;padding:12px 14px;overflow:auto;flex:1;
+}
+.memo-tools {font-size:13px;margin-bottom:9px}
+.memo-tools i {height:16px;width:16px;display:block;border:1px solid #8d9aab;border-radius:3px}
+.memo-tools button:has(i) {padding:5px}
+.memo-body .edit-area {min-height:80px;flex:1}
+#memo {height:100%;min-height:0;resize:none}
+.memo-footer {margin-top:10px}
+.memo-footer small {flex:1;min-width:145px;font-size:12px}
+.memo-footer button {padding:4px 13px}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" viewBox="0 0 900 760" width="900" height="760">
+  <title>星めぐり　B-2 問2　星座投票の集計　問題</title>
+  <style>
+    text { font:22px sans-serif; fill:#162c47 }
+    .title { font-size:34px; font-weight:bold }
+    .label { font-size:20px; font-weight:bold; fill:#1959ac }
+    .minor { font-size:19px; fill:#485f79 }
+    .bold { font-weight:bold }
+    .sql { font:21px monospace; fill:#1a4366; white-space:pre }
+    .panel { fill:#f2f7fb; stroke:#d7e3ef }
+    .rule { stroke:#c8d8e8; fill:none }
+  </style>
+  <rect width="900" height="760" fill="#fff"/>
+  <path d="M0 0h900v8H0z" fill="#1959ac"/>
+  <text x="42" y="54" class="label">科目 B-2　/　問2　　問題</text>
+  <text x="858" y="54" class="minor" text-anchor="end">設問　/　図表は前ページ</text>
+  <text x="42" y="106" class="title">星座投票の集計</text>
+  <text x="42" y="164">星座ごとに有効票を数え、結果を全ての候補について1行ずつ表示する。</text>
+  <text x="42" y="200">投票がない星座や、全ての票が取り消された星座も0票として表示する。</text>
+  <rect x="42" y="235" width="816" height="135" rx="12" class="panel"/>
+  <text x="66" y="271" class="bold">資料の見方</text>
+  <text x="66" y="307">「図表 p.2」で前のページに戻れる。「別画面」でも表を確認できる。</text>
+  <text x="66" y="343">SQLで使う表名は「星座」と「投票」とする。</text>
+  <text x="42" y="411" class="label">設問1　集計結果</text>
+  <text x="42" y="448">表1と表2のデータから、星座IDがA、B、Cの各星座の有効票数を求めよ。</text>
+  <text x="42" y="501" class="label">設問2　星座ごとの得票数</text>
+  <text x="42" y="538">星座表を左側とする左外部結合を使い、星座IDと有効票数を求めるSQLを</text>
+  <text x="42" y="573">書け。星座や投票の行が増えても、同じ条件で集計できるようにする。</text>
+  <text x="42" y="626" class="label">設問3　条件を指定する場所</text>
+  <text x="42" y="663">結合後にWHERE句で有効票だけに絞ると困る理由を80字以内で述べよ。</text>
+  <path class="rule" d="M42 700H858"/>
+  <text x="42" y="736" class="minor">星めぐり　/　自作サンプル</text>
+  <text x="858" y="736" class="minor" text-anchor="end">p. 3</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" viewBox="0 0 900 760" width="900" height="760">
+  <title>星めぐり　B-2 問2　星座投票の集計　解答例と考え方</title>
+  <style>
+    text { font:22px sans-serif; fill:#162c47 }
+    .title { font-size:34px; font-weight:bold }
+    .label { font-size:20px; font-weight:bold; fill:#087268 }
+    .minor { font-size:19px; fill:#485f79 }
+    .bold { font-weight:bold }
+    .sql { font:21px monospace; fill:#1a4366; white-space:pre }
+    .panel { fill:#f2f7fb; stroke:#d7e3ef }
+    .rule { stroke:#c8d8e8; fill:none }
+  </style>
+  <rect width="900" height="760" fill="#fff"/>
+  <path d="M0 0h900v8H0z" fill="#087268"/>
+  <text x="42" y="54" class="label">科目 B-2　/　問2　　解答例と考え方</text>
+  <text x="858" y="54" class="minor" text-anchor="end">左外部結合と集計</text>
+  <text x="42" y="106" class="title">星座投票の集計</text>
+  <text x="42" y="159" class="label">設問1　集計結果</text>
+  <text x="42" y="200" class="bold">Aは2票、Bは0票、Cは0票。</text>
+  <text x="42" y="235">Aの3票目とBの1票は取り消されている。Cには投票がない。</text>
+  <text x="42" y="286" class="label">設問2　星座ごとの得票数</text>
+  <rect x="42" y="310" width="816" height="214" rx="12" class="panel"/>
+  <text x="70" y="352" class="sql">SELECT s.星座ID, COUNT(v.票番号) AS 有効票数</text>
+  <text x="70" y="386" class="sql">FROM 星座 s</text>
+  <text x="70" y="420" class="sql">LEFT JOIN 投票 v</text>
+  <text x="97" y="454" class="sql">ON s.星座ID = v.星座ID AND v.状態 = '有効'</text>
+  <text x="70" y="488" class="sql">GROUP BY s.星座ID</text>
+  <text x="42" y="566">有効票がないと、結合後の票番号はNULLになる。COUNT(v.票番号)は</text>
+  <text x="42" y="599">この行を数えないが、COUNT(*)は1行として数えてしまう。</text>
+  <text x="42" y="640" class="label">設問3　条件を指定する場所</text>
+  <text x="42" y="678" class="bold">WHERE句で有効票だけを残すと、0票の星座が結果から消えるから。</text>
+  <path class="rule" d="M42 700H858"/>
+  <text x="42" y="736" class="minor">星めぐり　/　自作サンプル</text>
+  <text x="858" y="736" class="minor" text-anchor="end">B-2　問2</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" viewBox="0 0 900 760" width="900" height="760">
+  <title>星めぐり　B-2 問2　星座投票の集計　問題</title>
+  <style>
+    text { font:22px sans-serif; fill:#162c47 }
+    .title { font-size:34px; font-weight:bold }
+    .label { font-size:20px; font-weight:bold; fill:#1959ac }
+    .minor { font-size:19px; fill:#485f79 }
+    .bold { font-weight:bold }
+    .sql { font:21px monospace; fill:#1a4366; white-space:pre }
+    .panel { fill:#f2f7fb; stroke:#d7e3ef }
+    .rule { stroke:#c8d8e8; fill:none }
+  </style>
+  <rect width="900" height="760" fill="#fff"/>
+  <path d="M0 0h900v8H0z" fill="#1959ac"/>
+  <text x="42" y="54" class="label">科目 B-2　/　問2　　問題</text>
+  <text x="858" y="54" class="minor" text-anchor="end">資料　/　設問は次ページ</text>
+  <text x="42" y="106" class="title">星座投票の集計</text>
+  <text x="42" y="158">次の上映で紹介する星座を投票で決める。候補の星座は星座表で管理し、</text>
+  <text x="42" y="193">1票ごとに投票表へ1行を登録する。取り消した票も削除しない。</text>
+  <text x="42" y="225">SQLで使う表名は「星座」と「投票」とする。</text>
+  <rect x="42" y="233" width="323" height="328" rx="12" class="panel"/>
+  <rect x="388" y="233" width="470" height="328" rx="12" class="panel"/>
+  <text x="66" y="278" class="bold">表1　星座</text>
+  <text x="412" y="278" class="bold">表2　投票</text>
+  <path class="rule" d="M65 350H342M65 397H342M65 444H342M65 491H342M412 350H834M412 397H834M412 444H834M412 491H834"/>
+  <g text-anchor="middle">
+    <text x="126" y="332" class="label">星座ID</text><text x="267" y="332" class="label">星座名</text>
+    <text x="126" y="383">A</text><text x="267" y="383">こと座</text>
+    <text x="126" y="430">B</text><text x="267" y="430">わし座</text>
+    <text x="126" y="477">C</text><text x="267" y="477">はくちょう座</text>
+    <text x="479" y="332" class="label">票番号</text><text x="621" y="332" class="label">星座ID</text><text x="763" y="332" class="label">状態</text>
+    <text x="479" y="383">1</text><text x="621" y="383">A</text><text x="763" y="383">有効</text>
+    <text x="479" y="430">2</text><text x="621" y="430">A</text><text x="763" y="430">有効</text>
+    <text x="479" y="477">3</text><text x="621" y="477">A</text><text x="763" y="477">取消</text>
+    <text x="479" y="524">4</text><text x="621" y="524">B</text><text x="763" y="524">取消</text>
+  </g>
+  <text x="42" y="613">星座表の主キーは星座ID、投票表の主キーは票番号である。</text>
+  <text x="42" y="650">投票表の星座IDは星座表を参照する。どの列にもNULLは入らない。</text>
+  <path class="rule" d="M42 700H858"/>
+  <text x="42" y="736" class="minor">星めぐり　/　自作サンプル</text>
+  <text x="858" y="736" class="minor" text-anchor="end">p. 2</text>
+</svg>

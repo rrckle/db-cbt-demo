@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" viewBox="0 0 900 760" width="900" height="760">
+  <title>星めぐり　B-1 問3　配布カードの集計　問題</title>
+  <style>
+    text { font:22px sans-serif; fill:#162c47 }
+    .title { font-size:34px; font-weight:bold }
+    .label { font-size:20px; font-weight:bold; fill:#1959ac }
+    .minor { font-size:19px; fill:#485f79 }
+    .bold { font-weight:bold }
+    .sql { font:21px monospace; fill:#1a4366; white-space:pre }
+    .panel { fill:#f2f7fb; stroke:#d7e3ef }
+    .rule { stroke:#c8d8e8; fill:none }
+  </style>
+  <rect width="900" height="760" fill="#fff"/>
+  <path d="M0 0h900v8H0z" fill="#1959ac"/>
+  <text x="42" y="54" class="label">科目 B-1　/　問3　　問題</text>
+  <text x="858" y="54" class="minor" text-anchor="end">集計とSQL</text>
+  <text x="42" y="106" class="title">配布カードの集計</text>
+  <text x="42" y="161">上映後に星座カードを配る。配布表には1回の上映につき1行があり、</text>
+  <text x="42" y="196">スタッフが枚数を確認すると、状態が「仮」から「確定」に変わる。</text>
+  <rect x="42" y="229" width="816" height="253" rx="12" class="panel"/>
+  <text x="66" y="269" class="bold">表1　配布</text>
+  <path class="rule" d="M66 325H834M66 362H834M66 399H834M66 436H834"/>
+  <g text-anchor="middle">
+    <text x="157" y="311" class="label">回番号</text><text x="341" y="311" class="label">会場ID</text>
+    <text x="531" y="311" class="label">枚数</text><text x="739" y="311" class="label">状態</text>
+    <text x="157" y="352">11</text><text x="341" y="352">H1</text><text x="531" y="352">18</text><text x="739" y="352">確定</text>
+    <text x="157" y="389">12</text><text x="341" y="389">H2</text><text x="531" y="389">9</text><text x="739" y="389">仮</text>
+    <text x="157" y="426">13</text><text x="341" y="426">H1</text><text x="531" y="426">7</text><text x="739" y="426">確定</text>
+    <text x="157" y="463">14</text><text x="341" y="463">H3</text><text x="531" y="463">6</text><text x="739" y="463">確定</text>
+  </g>
+  <text x="42" y="536" class="label">設問1　配布枚数</text>
+  <text x="42" y="572">表1で、確定した配布枚数は全会場を合わせて何枚か。</text>
+  <text x="42" y="614" class="label">設問2　会場ごとの集計</text>
+  <text x="42" y="647">確定した行だけを使い、会場IDと会場別の枚数の合計を求めるSQLを書け。</text>
+  <text x="42" y="680">SQLで使う表名は「配布」とする。</text>
+  <path class="rule" d="M42 700H858"/>
+  <text x="42" y="736" class="minor">星めぐり　/　自作サンプル</text>
+  <text x="858" y="736" class="minor" text-anchor="end">p. 3</text>
+</svg>

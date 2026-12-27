@@ -1,0 +1,20 @@
+/* 拡大・縮小時は Reader が位置を復元するため、ブラウザの自動調整を止める。 */
+.reader{overflow-anchor:none;background:#e9edf3}
+.paper-shade{position:absolute;background:rgba(0,0,0,.14);pointer-events:none}
+.tools .zoom-controls,.tools .pen-controls{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;font-size:13px}
+.tools .zoom-controls{margin-right:5px}
+.tools .zoom-slider{width:clamp(82px,8vw,130px);height:26px;padding:0;margin:0 3px;accent-color:#175bc4;cursor:pointer}
+.tools .scale{width:55px;text-align:center;font-variant-numeric:tabular-nums}
+.other-paper{
+  --paper-width:min(760px,78vw);--paper-height:min(680px,72vh);
+  position:fixed;left:calc((100vw - var(--paper-width))/2);top:calc((100vh - var(--paper-height))/2);
+  width:var(--paper-width);height:var(--paper-height);min-width:min(395px,96vw);min-height:min(320px,94vh);
+  max-width:100vw;max-height:100vh;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;
+  background:white;border:2px solid #136e62;border-radius:10px;box-shadow:0 10px 36px #17385c40;overflow:hidden;
+}
+.other-paper.large{--paper-width:94vw;--paper-height:92vh}
+.paper-title{display:flex;align-items:center;gap:6px;padding:5px 8px 5px 14px;background:#136e62;color:white;cursor:move;touch-action:none;user-select:none}
+.paper-title b{margin-right:auto;font-size:14px}
+.paper-title button{color:#11594e;border:0;padding:4px 10px}
+.other-paper footer{text-align:center;padding:6px 0;border-top:1px solid var(--line)}
+.other-paper footer button{margin:auto;padding:4px 30px}

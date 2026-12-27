@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" viewBox="0 0 900 760" width="900" height="760">
+  <title>星めぐり　B-2 問1　台本の改訂履歴　問題</title>
+  <style>
+    text { font:22px sans-serif; fill:#162c47 }
+    .title { font-size:34px; font-weight:bold }
+    .label { font-size:20px; font-weight:bold; fill:#1959ac }
+    .minor { font-size:19px; fill:#485f79 }
+    .bold { font-weight:bold }
+    .sql { font:21px monospace; fill:#1a4366; white-space:pre }
+    .panel { fill:#f2f7fb; stroke:#d7e3ef }
+    .rule { stroke:#c8d8e8; fill:none }
+  </style>
+  <rect width="900" height="760" fill="#fff"/>
+  <path d="M0 0h900v8H0z" fill="#1959ac"/>
+  <text x="42" y="54" class="label">科目 B-2　/　問1　　問題</text>
+  <text x="858" y="54" class="minor" text-anchor="end">履歴を残す設計</text>
+  <text x="42" y="106" class="title">台本の改訂履歴</text>
+  <text x="42" y="153">上映用の台本は何度も改訂する。台本表に台本ID（主キー）と題名を記録する。</text>
+  <text x="42" y="187">初版も改訂版の一つとし、台本ごとに版番号を1から順に振る。</text>
+  <text x="42" y="221">各版には全体で一意な版IDを発行し、その版の本文を変更せずに残す。</text>
+  <text x="42" y="260">投影1回につき1件の投影記録を作り、使った版を一つ記録する。</text>
+  <text x="42" y="294">同じ版を何度使ってもよく、新しい版が出た後も古い版を使える。</text>
+  <rect x="42" y="314" width="816" height="124" rx="12" class="panel"/>
+  <text x="66" y="345" class="bold">図1　エンティティの一覧</text>
+  <g fill="white" stroke="#4686be" stroke-width="2">
+    <rect x="66" y="360" width="231" height="58" rx="6"/>
+    <rect x="334" y="360" width="231" height="58" rx="6"/>
+    <rect x="603" y="360" width="231" height="58" rx="6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="181" y="397">投影記録</text><text x="449" y="397">台本</text>
+    <text x="718" y="397">改訂版</text>
+  </g>
+  <text x="42" y="473" class="label">設問1　改訂版と他の表の関係</text>
+  <text x="42" y="507">図1で改訂版に直接つながる関係を全て示せ。矢印は1から多に向ける。</text>
+  <text x="42" y="543" class="label">設問2　改訂版の列</text>
+  <text x="42" y="577">改訂版に必要な列を全て挙げ、主キーと外部キーを指定せよ。</text>
+  <text x="42" y="611">主キーには1列で一意になるIDを選ぶ。</text>
+  <text x="42" y="647" class="label">設問3　投影記録の外部キー</text>
+  <text x="42" y="681">投影記録に残す外部キー1列と、その理由を80字以内で述べよ。</text>
+  <path class="rule" d="M42 700H858"/>
+  <text x="42" y="736" class="minor">星めぐり　/　自作サンプル</text>
+  <text x="858" y="736" class="minor" text-anchor="end">p. 1</text>
+</svg>

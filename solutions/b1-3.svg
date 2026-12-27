@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" viewBox="0 0 900 760" width="900" height="760">
+  <title>星めぐり　B-1 問3　配布カードの集計　解答例と考え方</title>
+  <style>
+    text { font:22px sans-serif; fill:#162c47 }
+    .title { font-size:34px; font-weight:bold }
+    .label { font-size:20px; font-weight:bold; fill:#087268 }
+    .minor { font-size:19px; fill:#485f79 }
+    .bold { font-weight:bold }
+    .sql { font:21px monospace; fill:#1a4366; white-space:pre }
+    .panel { fill:#f2f7fb; stroke:#d7e3ef }
+    .rule { stroke:#c8d8e8; fill:none }
+  </style>
+  <rect width="900" height="760" fill="#fff"/>
+  <path d="M0 0h900v8H0z" fill="#087268"/>
+  <text x="42" y="54" class="label">科目 B-1　/　問3　　解答例と考え方</text>
+  <text x="858" y="54" class="minor" text-anchor="end">集計とSQL</text>
+  <text x="42" y="106" class="title">配布カードの集計</text>
+  <text x="42" y="164" class="label">設問1　配布枚数</text>
+  <text x="42" y="210" class="bold">31枚</text>
+  <text x="42" y="254">回番号12の9枚はまだ「仮」なので含めない。確定した3回の枚数を</text>
+  <text x="42" y="289">足すと、18 ＋ 7 ＋ 6 ＝ 31 になる。</text>
+  <text x="42" y="350" class="label">設問2　会場ごとの集計</text>
+  <rect x="42" y="381" width="816" height="190" rx="12" class="panel"/>
+  <text class="sql" x="70" y="425">SELECT 会場ID, SUM(枚数)</text>
+  <text class="sql" x="70" y="462">FROM 配布</text>
+  <text class="sql" x="70" y="499">WHERE 状態 = '確定'</text>
+  <text class="sql" x="70" y="536">GROUP BY 会場ID</text>
+  <text x="42" y="623">WHEREで確定した行に絞ってから、会場IDごとに枚数を合計する。</text>
+  <text x="42" y="658">H1は25枚、H3は6枚になる。確定した行がないH2は結果に出ない。</text>
+  <path class="rule" d="M42 700H858"/>
+  <text x="42" y="736" class="minor">星めぐり　/　自作サンプル</text>
+  <text x="858" y="736" class="minor" text-anchor="end">B-1　問3</text>
+</svg>

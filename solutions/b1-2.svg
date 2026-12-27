@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" viewBox="0 0 900 760" width="900" height="760">
+  <title>星めぐり　B-1 問2　機材の点検　解答例と考え方</title>
+  <style>
+    text { font:22px sans-serif; fill:#162c47 }
+    .title { font-size:34px; font-weight:bold }
+    .label { font-size:20px; font-weight:bold; fill:#087268 }
+    .minor { font-size:19px; fill:#485f79 }
+    .bold { font-weight:bold }
+    .sql { font:21px monospace; fill:#1a4366; white-space:pre }
+    .panel { fill:#f2f7fb; stroke:#d7e3ef }
+    .rule { stroke:#c8d8e8; fill:none }
+  </style>
+  <rect width="900" height="760" fill="#fff"/>
+  <path d="M0 0h900v8H0z" fill="#087268"/>
+  <text x="42" y="54" class="label">科目 B-1　/　問2　　解答例と考え方</text>
+  <text x="858" y="54" class="minor" text-anchor="end">属性とキー</text>
+  <text x="42" y="106" class="title">機材の点検</text>
+  <text x="42" y="161" class="label">設問1　点検表の設計</text>
+  <rect x="42" y="191" width="816" height="245" rx="12" class="panel"/>
+  <text x="66" y="230" class="label">列名</text><text x="267" y="230" class="label">役割</text>
+  <text x="460" y="230" class="label">列の意味</text>
+  <path class="rule" d="M66 249H834M66 294H834M66 339H834M66 384H834"/>
+  <text x="66" y="281">点検ID</text><text x="267" y="281">主キー</text><text x="460" y="281">1件の点検を識別する</text>
+  <text x="66" y="326">機材ID</text><text x="267" y="326">外部キー</text><text x="460" y="326">機材表の機材IDを参照する</text>
+  <text x="66" y="371">点検日</text><text x="267" y="371">空欄</text><text x="460" y="371">点検した日</text>
+  <text x="66" y="416">判定</text><text x="267" y="416">空欄</text><text x="460" y="416">そのときの判定結果</text>
+  <text x="42" y="487">同じ日に同じ機材を複数回点検できる。機材IDと点検日の組では</text>
+  <text x="42" y="522">点検を区別できないため、点検IDを主キーにする。</text>
+  <text x="42" y="583" class="label">設問2　機材名の変更</text>
+  <text x="42" y="625" class="bold">機材表の1行だけを直せば済み、点検表の更新漏れで機材名が</text>
+  <text x="42" y="660" class="bold">食い違うのを防げるから。</text>
+  <path class="rule" d="M42 700H858"/>
+  <text x="42" y="736" class="minor">星めぐり　/　自作サンプル</text>
+  <text x="858" y="736" class="minor" text-anchor="end">B-1　問2</text>
+</svg>

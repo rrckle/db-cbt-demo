@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" viewBox="0 0 900 760" width="900" height="760">
+  <title>星めぐり　B-1 問1　上映会の予約　問題</title>
+  <style>
+    text { font:22px sans-serif; fill:#162c47 }
+    .title { font-size:34px; font-weight:bold }
+    .label { font-size:20px; font-weight:bold; fill:#1959ac }
+    .minor { font-size:19px; fill:#485f79 }
+    .bold { font-weight:bold }
+    .sql { font:21px monospace; fill:#1a4366; white-space:pre }
+    .panel { fill:#f2f7fb; stroke:#d7e3ef }
+    .rule { stroke:#c8d8e8; fill:none }
+  </style>
+  <rect width="900" height="760" fill="#fff"/>
+  <path d="M0 0h900v8H0z" fill="#1959ac"/>
+  <text x="42" y="54" class="label">科目 B-1　/　問1　　問題</text>
+  <text x="858" y="54" class="minor" text-anchor="end">関係と一意制約</text>
+  <text x="42" y="106" class="title">上映会の予約</text>
+  <text x="42" y="161">上映回ごとに会場は一つで、同じ会場で何度も上映できる。</text>
+  <text x="42" y="196">上映回には固有の回番号を、会員には固有の会員番号を振る。</text>
+  <text x="42" y="243">会員は複数の上映回を予約でき、各回に複数の会員が申し込める。</text>
+  <text x="42" y="278">同じ会員が同じ回を予約できるのは一度だけで、人数も記録する。</text>
+  <rect x="42" y="310" width="816" height="156" rx="12" class="panel"/>
+  <text x="66" y="350" class="bold">図1　エンティティの一覧</text>
+  <g fill="white" stroke="#4686be" stroke-width="2">
+    <rect x="66" y="373" width="171" height="63" rx="6"/>
+    <rect x="265" y="373" width="171" height="63" rx="6"/>
+    <rect x="464" y="373" width="171" height="63" rx="6"/>
+    <rect x="663" y="373" width="171" height="63" rx="6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="151" y="413">会場</text><text x="350" y="413">会員</text>
+    <text x="549" y="413">予約</text><text x="748" y="413">上映回</text>
+  </g>
+  <text x="42" y="502" class="label">設問1　予約の関係</text>
+  <text x="42" y="537">図1で予約に直接つながる関係を全て示せ。矢印は1から多に向ける。</text>
+  <text x="42" y="577" class="label">設問2　二重予約の防止</text>
+  <text x="42" y="612">予約表の列は予約番号、会員番号、回番号、人数の四つとする。</text>
+  <text x="42" y="646">主キーは予約番号で、どの列にもNULLは入らない。</text>
+  <text x="42" y="680">二重予約を防ぐために一意にする列の組と理由を60字以内で述べよ。</text>
+  <path class="rule" d="M42 700H858"/>
+  <text x="42" y="736" class="minor">星めぐり　/　自作サンプル</text>
+  <text x="858" y="736" class="minor" text-anchor="end">p. 1</text>
+</svg>
