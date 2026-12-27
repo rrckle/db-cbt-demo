@@ -1,6 +1,6 @@
 'use strict';
 
-// 画面内の別ウィンドウ用。タイトルバーと枠だけがドラッグを開始する。
+// 画面内の別ウィンドウ用。ドラッグできるのはタイトルバーと枠だけ。
 const Floating=(()=>{
   let topLayer=100;
   const between=(v,low,high)=>Math.min(Math.max(low,high),Math.max(low,v));
